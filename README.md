@@ -1,6 +1,6 @@
-# Olá, eu sou [Wladimir] 👋
+# Olá, eu sou Wladimir👋
 
-**[Engenharia de Software | Analista de Sistemas]**
+**Engenharia de Software | Analista de Sistemas**
 
 [Sou apaixonado por tecnologia e procuro criar soluções para problemas reais através de código. Busco sempre aprender e me capacitara para estar sempre atualizado e preparado.]
 
@@ -8,7 +8,7 @@
 - 🌱 Estou aprendendo: **[PHP, Laravel, Cibersecurity, Engenharia de IA]**
 - 🎯 Objetivo: **[Me capacitar cada dia mais para ser o melhor profissional possível.]**
 - 📍 Localização: **[Uberlândia, MG]**
-- ⚡ Curiosidade: **[Adoro aprender, café, jogos, Anime.]**
+- ⚡ Curiosidade: **Adoro aprender, café, jogos, Anime.**
 
 ---
 

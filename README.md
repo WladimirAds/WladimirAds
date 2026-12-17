@@ -4,10 +4,10 @@
 
 [Sou apaixonado por tecnologia e procuro criar soluções para problemas reais através de código. Busco sempre aprender e me capacitara para estar sempre atualizado e preparado.]
 
-- 🔭 Estou trabalhando em: **[Projetos Pessoais utilizado tecnologias e ferramentas como PHP, Laravel, Flutter, Banco de dados, etc.]**
-- 🌱 Estou aprendendo: **[PHP, Laravel, Cibersecurity, Engenharia de IA]**
-- 🎯 Objetivo: **[Me capacitar cada dia mais para ser o melhor profissional possível.]**
-- 📍 Localização: **[Uberlândia, MG]**
+- 🔭 Estou trabalhando em: **Projetos Pessoais utilizado tecnologias e ferramentas como PHP, Laravel, Flutter, Banco de dados, etc.**
+- 🌱 Estou aprendendo: **PHP, Laravel, Cibersecurity, Engenharia de IA**
+- 🎯 Objetivo: **Me capacitar cada dia mais para ser o melhor profissional possível.**
+- 📍 Localização: **Uberlândia, MG**
 - ⚡ Curiosidade: **Adoro aprender, café, jogos, Anime.**
 
 ---
@@ -35,8 +35,8 @@
 <!-- Opcional. Funciona sozinho depois que você troca SEU-USUARIO. -->
 
 <p align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=default" alt="Estatísticas do GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact" alt="Linguagens mais usadas" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=WladimirAds&show_icons=true&theme=default" alt="Estatísticas do GitHub" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WladimirAds&layout=compact" alt="Linguagens mais usadas" />
 </p>
 
 ---
